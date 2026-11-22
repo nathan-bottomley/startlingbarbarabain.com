@@ -1,38 +1,22 @@
-media-controller {
-  inline-size: 100%;
-  overflow: hidden;
-  border-radius: 0.5rem;
-
-  --media-font-family: "Futura Book", serif;
-  --media-font-weight: 300;
-  --media-primary-color: var(--barbara-brown);
-  --media-control-background: var(--barbara-beige-light);
-  --media-control-hover-background: white;
-  --media-range-track-background: var(--barbara-beige-dark);
-  --media-preview-time-text-shadow: none;
+podcast-player {
+  --player-accent-color: var(--barbara-brown);
+  --player-text-color: var(--barbara-brown);
+  --player-background-color: var(--barbara-beige-light);
+  --player-border-color: transparent;
+  --player-hover-background-color: white;
+  --player-track-color: var(--barbara-beige-dark);
+  --player-font-family: "Futura Book", serif;
+  --player-radius: 0.5rem;
+  --player-skip-number-scale: 0.9;
+  --player-padding-inline: var(--size-s);
 
   * {
     margin-block-start: 0;
   }
 
-  media-control-bar {
-    inline-size: 100%;
-  }
-
-  media-airplay-button[mediaairplayunavailable] {
-    display: none;
-  }
-
-  media-volume-range[mediavolumeunavailable] {
-    display: none;
-  }
-
-  @media (width < 400px) {
-    --media-control-padding: 0.5rem;
-
-    media-volume-range {
-      display: none;
-    }
+  /* The reset's unlayered `font: inherit` beats the player's layered font size */
+  [data-player-speed] {
+    font-size: var(--player-controls-font-size, 0.875rem);
   }
 }
 

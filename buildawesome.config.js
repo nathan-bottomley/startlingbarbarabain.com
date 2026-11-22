@@ -47,6 +47,7 @@ export default function (eleventyConfig) {
   })
 
   eleventyConfig.addPassthroughCopy('src/js')
+  eleventyConfig.addPassthroughCopy({ 'node_modules/fte-podcast-player/podcast-player.js': 'js/podcast-player.js' })
   eleventyConfig.addPassthroughCopy('src/img')
   eleventyConfig.addPassthroughCopy('src/fonts')
   eleventyConfig.addPassthroughCopy({ 'src/icons': '/' })

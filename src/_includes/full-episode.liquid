@@ -26,20 +26,11 @@
 
   {{ post.content }}
   <figure type="audio">
-    <media-controller audio defaultduration="{{ post.data.episode.duration }}">
-      <audio preload="none" slot="media">
+    <podcast-player duration="{{ post.data.episode.duration }}" aria-label="Episode {{ post.data.episode.episodeNumber }}: {{ post.data.title }}">
+      <audio controls>
         <source src="{{ post.data.episode.url }}" type="audio/mpeg">
       </audio>
-      <media-control-bar>
-        <media-play-button></media-play-button>
-        <media-time-display showduration></media-time-display>
-        <media-time-range></media-time-range>
-        <media-mute-button></media-mute-button>
-        <media-volume-range></media-volume-range>
-        <media-playback-rate-button rates="0.7 1 1.2 1.5 1.7 2"></media-playback-rate-button>
-        <media-airplay-button></media-airplay-button>
-      </media-control-bar>
-    </media-controller>
+    </podcast-player>
     <figcaption>
     Recorded on {{ post.data.recordingDate | readableDate }} &middot;
     <a target="_blank" rel="noopener" href="{{ post.data.episode.url }}">Download</a> ({{ post.data.episode.size | readableSize: 1 }})<br>
