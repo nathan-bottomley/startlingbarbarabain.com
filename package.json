@@ -15,7 +15,7 @@
   "license": "ISC",
   "devDependencies": {
     "@11ty/eleventy-img": "^7.0.0",
-    "@awesome.me/buildawesome": "^4.0.0-alpha.8",
+    "@awesome.me/buildawesome": "4.0.0-alpha.10",
     "@sindresorhus/slugify": "^3.0.0",
     "browserslist": "^4.22.1",
     "dotenv": "^17.2.3",
@@ -23,7 +23,6 @@
     "fte-podcast-player": "github:nathan-bottomley/fte-podcast-player#semver:^0.2.0",
     "lightningcss": "^1.22.0",
     "luxon": "^3.4.3",
-    "markdown-it": "^14.0.0",
     "neostandard": "^0.11.4",
     "stylelint": "^17.2.0",
     "stylelint-config-recess-order": "^7.6.1",

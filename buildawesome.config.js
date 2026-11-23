@@ -2,15 +2,13 @@ import Podcaster from 'eleventy-plugin-podcaster'
 import { IdAttributePlugin } from '@awesome.me/buildawesome'
 import cssPlugin from './config/css-plugin.js'
 import { eleventyImageTransformPlugin } from '@11ty/eleventy-img'
-import markdownIt from 'markdown-it'
 import 'dotenv/config'
 
 export default function (eleventyConfig) {
-  const markdownLibrary = markdownIt({
+  eleventyConfig.amendLibrary('md', markdownLibrary => markdownLibrary.set({
     html: true,
     typographer: true
-  })
-  eleventyConfig.setLibrary('md', markdownLibrary)
+  }))
 
   eleventyConfig.addPlugin(Podcaster, {
     handleDrafts: true,
