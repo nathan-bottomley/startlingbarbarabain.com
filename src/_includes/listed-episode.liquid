@@ -21,7 +21,7 @@
   </p>
   {{ post.content }}
   <figure type="audio">
-    <podcast-player duration="{{ post.data.episode.duration }}" aria-label="Episode {{ post.data.episode.episodeNumber }}: {{ post.data.title }}">
+    <podcast-player duration="{{ post.data.episode.duration }}" artist="{{ post.data.site.title }}" artwork="{{ post.data.podcast.imagePath }}" aria-label="Episode {{ post.data.episode.episodeNumber }}: {{ post.data.title }}">
       <audio controls>
         <source src="{{ post.data.episode.url }}" type="audio/mpeg">
       </audio>
