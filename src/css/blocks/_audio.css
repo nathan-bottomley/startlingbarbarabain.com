@@ -8,15 +8,10 @@ podcast-player {
   --player-font-family: "Futura Book", serif;
   --player-radius: 0.5rem;
   --player-skip-number-scale: 0.9;
-  --player-padding-inline: var(--size-s);
+  --player-padding: var(--size-s);
 
   * {
     margin-block-start: 0;
-  }
-
-  /* The reset's unlayered `font: inherit` beats the player's layered font size */
-  [data-player-speed] {
-    font-size: var(--player-controls-font-size, 0.875rem);
   }
 }
 
