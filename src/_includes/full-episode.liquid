@@ -7,7 +7,11 @@
   {%- endif -%}
 
   <section class="space-1999-information" style="view-transition-name: episode-info-{{ post.data.episode.episodeNumber }}">
+    <is-land on:media="(prefers-reduced-motion: no-preference)">
+    <snow-fall>
     <img src="/img/{{ post.data.imageFile }}" alt="{{ post.data.imageAlt }}" sizes="(min-width: 400px) 530px, calc(80vw + 28px)" eleventy:widths="332,530,996" style="view-transition-name: episode-image-{{ post.data.episode.episodeNumber }}">
+    </snow-fall>
+    </is-land>
       {%- if thisEpisode -%}
         <p>
           Season {{ thisEpisode.season }},

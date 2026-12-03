@@ -3,7 +3,11 @@
   <h1 class="episode-title" style="view-transition-name: episode-title-{{ post.data.episode.episodeNumber }}"><a href="{{ post.url }}">{{ post.data.title }}</a></h1>
 
   <section class="space-1999-information" style="view-transition-name: episode-info-{{ post.data.episode.episodeNumber }}">
-    <img src="/img/{{ post.data.imageFile }}" alt="{{ post.data.imageAlt }}" sizes="(min-width: 400px) 332px, calc(80vw + 28px)" eleventy:widths="332,664,996" style="view-transition-name: episode-image-{{ post.data.episode.episodeNumber }}">
+    <is-land on:media="(prefers-reduced-motion: no-preference)">
+    <snow-fall>
+      <img src="/img/{{ post.data.imageFile }}" alt="{{ post.data.imageAlt }}" sizes="(min-width: 400px) 332px, calc(80vw + 28px)" eleventy:widths="332,664,996" style="view-transition-name: episode-image-{{ post.data.episode.episodeNumber }}">
+    </snow-fall>
+    </is-land>
     {%- if thisEpisode -%}
     <p>
       Season {{ thisEpisode.season }},
