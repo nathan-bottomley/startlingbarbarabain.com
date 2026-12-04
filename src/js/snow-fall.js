@@ -93,6 +93,16 @@ class Snow extends HTMLElement {
   }
 
   connectedCallback () {
+    // element mode measures the image, so wait until it has loaded
+    const img = this.firstElementChild
+    if (img instanceof HTMLImageElement && !img.complete) {
+      img.addEventListener('load', () => this.init(), { once: true })
+      return
+    }
+    this.init()
+  }
+
+  init () {
     // https://caniuse.com/mdn-api_cssstylesheet_replacesync
     if (this.shadowRoot || !('replaceSync' in CSSStyleSheet.prototype)) {
       return
